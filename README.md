@@ -8,13 +8,13 @@ A self-contained attendance recorder built around an ESP32-S3, in a 3D printed e
 
 ## Problem
 
-Calling names takes class time, and paper sheets are easy to lose or falsify. ADEN records time in and time out on a dedicated device.
+Calling names takes class time, and paper sheets are easy to lose or falsify. ADEN records time in and time out on a dedicated device. Students enter their student code on the touchscreen.
 
 ## Hardware
 
 - ESP32-S3
 - SPI TFT touchscreen
-- NFC module
+- NFC module (installed, not working yet)
 - Real-time clock
 - PIR motion sensor
 - Speaker for audio prompts
@@ -43,4 +43,4 @@ Rei Benedict L. Millano: firmware logic, touchscreen interface and enclosure. AI
 
 ## Repository status
 
-The firmware and enclosure files have not been uploaded yet.
+NFC card reading does not work yet because of driver problems. The firmware and enclosure files have not been uploaded yet.
